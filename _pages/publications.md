@@ -21,6 +21,9 @@ author_profile: true
 
 ## **Journal Papers**
 
+1. <span id="JSS2026-MASSurvey" data-pub="JSS2026-MASSurvey" class="pub-anchor"></span> Asad Ur Rehman, Syed Mohammad Kashif, **Ruiyin Li\***, Peng Liang\*, Zengyang Li, and Arif Ali Khan: ”Understanding Issues, Causes and Solutions in Open-Source LLM-based Multi-Agent Systems“, (under review) Journal of Systems and Software, 2026. [[<u>PDF</u>](https://arxiv.org/abs/2610.00905)] <!-- pub_link: JSS2026-MASSurvey -->
+
+
 1. <span id="fasterpy-tosem-2026" data-pub="fasterpy-tosem-2026" class="pub-anchor"></span> Yue Wu, Minghao Han, **Ruiyin Li\***, Peng Liang, Amjed Tahir, Zengyang Li, Qiong Feng, and Mojtaba Shahin: "*FasterPy: An LLM-based Code Execution Efficiency Optimization Framework*," (under review) *ACM Transactions on Software Engineering and Methodology*, 2026. [[<u>PDF</u>](https://arxiv.org/abs/2512.22827)] <!-- pub_link: fasterpy-tosem-2026 -->
 
 1. <span id="rule-taxonomy-ai-ide-tosem-2026" data-pub="rule-taxonomy-ai-ide-tosem-2026" class="pub-anchor"></span> Guangzong Cai, **Ruiyin Li\***, Peng Liang, Zengyang Li, and Mojtaba Shahin: "*Rule Taxonomy and Evolution in AI IDEs: A Mining and Survey Study*“, Transactions on Software Engineering and Methodology," (under review) *ACM Transactions on Software Engineering and Methodology*, 2026. [[<u>PDF</u>](https://arxiv.org/abs/2606.12231)] <!-- pub_link: rule-taxonomy-ai-ide-tosem-2026 -->

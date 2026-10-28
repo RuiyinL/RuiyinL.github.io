@@ -36,10 +36,10 @@ Education
 
 Awards
 ======
-- Special Project for Introducing Overseas Postdoctoral Talent, 2025.
+- ********** Project, 2025.
 - Second Prize, The 6th Faculty and Staff Innovation and Entrepreneurship Competition, Wuhan University, 2025
 - Young Talents Award, Wuhan Society of Computer Software Engineering, 2024.
-- Hubei Provincial Talent Postdoctoral Fellow, 2024 (only around 100 people)
+- Hubei Provincial Talent Postdoctoral Fellow, 2024 (only 100 people)
 - Young Talent Award, Wuhan Computer Software Engineering Association, 2024
 - Excellent Student Award, Wuhan University, 2023
 - Yangtze Power Scholarship, Wuhan University, 2023
@@ -83,7 +83,7 @@ Grants & Projects
 
 获奖与荣誉
 ======
-- 海外博士后引才专项，2025，入选（国家级人才项目）
+- **********，2025，入选（国家级人才项目）
 - 武汉大学第六届教职工创新创业大赛二等奖，武汉大学，2025
 - “青年才俊奖”，武汉计算机软件工程学会，2024
 - 湖北省博士后尖端人才引进项目，2024，入选（省级人才项目）
