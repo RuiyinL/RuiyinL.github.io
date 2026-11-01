@@ -36,87 +36,117 @@
 .site-lang-dropdown__trigger {
   display: inline-flex;
   align-items: center;
-  gap: 0.35em;
+  gap: 0.4rem;
   margin: 0;
-  padding: 0.45em 0.85em;
+  padding: 0.35rem 0.7rem 0.35rem 0.6rem;
+  min-height: 2rem;
   font-family: inherit;
-  font-size: 0.85em;
-  font-weight: 600;
-  line-height: 1.2;
-  color: #494e52;
+  font-size: 0.85rem;
+  font-weight: 500;
+  line-height: 1;
+  color: #4a5568;
   background: #fff;
-  border: 1px solid #c8c8c8;
-  border-radius: 4px;
+  border: 1px solid #d5d9e0;
+  border-radius: 999px;
   cursor: pointer;
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
-  transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+  box-shadow: none;
+  transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
 }
 
 .site-lang-dropdown__trigger:hover {
-  border-color: #8a8a8a;
-  background: #fafafa;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  border-color: #b8bec8;
+  background: #fafbfc;
+  color: #2d3748;
 }
 
 .site-lang-dropdown.is-open .site-lang-dropdown__trigger {
-  border-color: #6a6a6a;
-  background: #f5f5f5;
+  border-color: #aeb4bf;
+  background: #f7f8fa;
+  color: #2d3748;
 }
 
-.site-lang-dropdown__caret {
+.site-lang-dropdown__globe {
+  flex: 0 0 auto;
+  display: block;
+  color: inherit;
+}
+
+.site-lang-dropdown__current {
   display: inline-block;
-  width: 0;
-  height: 0;
-  margin-left: 0.1em;
-  border-left: 4px solid transparent;
-  border-right: 4px solid transparent;
-  border-top: 5px solid #6f777d;
+  min-width: 1em;
+  font-size: 0.92em;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: inherit;
+}
+
+.site-lang-dropdown__chevron {
+  flex: 0 0 auto;
+  display: block;
+  margin-left: 0.05rem;
+  color: inherit;
+  opacity: 0.75;
   transition: transform 0.15s ease;
 }
 
-.site-lang-dropdown.is-open .site-lang-dropdown__caret {
+.site-lang-dropdown.is-open .site-lang-dropdown__chevron {
   transform: rotate(180deg);
 }
 
 .site-lang-dropdown__panel {
   position: absolute;
-  top: calc(100% + 6px);
+  top: calc(100% + 8px);
   right: 0;
-  min-width: 11rem;
-  padding: 0.35rem 0;
+  min-width: 8.5rem;
+  padding: 0.35rem;
   margin: 0;
   background: #fff;
-  border: 1px solid #dadada;
-  border-radius: 6px;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  border: 1px solid #d8dde5;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(45, 55, 72, 0.1);
   z-index: 100;
 }
 
 .site-lang-dropdown__option {
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
   width: 100%;
   margin: 0;
-  padding: 0.55rem 1rem 0.55rem 1.15rem;
+  padding: 0.55rem 0.7rem;
   font: inherit;
-  font-size: 0.9em;
+  font-size: 0.88rem;
+  font-weight: 500;
+  line-height: 1.2;
   text-align: left;
-  color: #3c4043;
+  color: #8a93a3;
   background: transparent;
   border: 0;
+  border-radius: 10px;
   cursor: pointer;
-  transition: background 0.12s ease;
+  transition: background 0.12s ease, color 0.12s ease;
 }
 
 .site-lang-dropdown__option:hover,
 .site-lang-dropdown__option:focus {
   outline: none;
-  background: #f1f3f4;
+  background: #f4f6f8;
+  color: #4a5568;
 }
 
 .site-lang-dropdown__option[aria-checked="true"] {
-  font-weight: 700;
-  color: #000;
-  background: #f6f8fa;
+  font-weight: 600;
+  color: #2d3748;
+  background: transparent;
+}
+
+.site-lang-dropdown__option[aria-checked="true"]:hover,
+.site-lang-dropdown__option[aria-checked="true"]:focus {
+  background: #f4f6f8;
+}
+
+.site-lang-dropdown__label {
+  white-space: nowrap;
 }
 
 /* 兜底：若 Language 仍在 .greedy-nav 内，抵消主题对全部 button 的样式 */
@@ -129,13 +159,18 @@
 
 .greedy-nav .site-lang-dropdown__trigger {
   background: #fff !important;
-  color: #494e52 !important;
-  border: 1px solid #c8c8c8 !important;
+  color: #4a5568 !important;
+  border: 1px solid #d5d9e0 !important;
+  border-radius: 999px !important;
 }
 
 .greedy-nav .site-lang-dropdown__option {
   background: transparent !important;
-  color: #3c4043 !important;
+  color: #8a93a3 !important;
+}
+
+.greedy-nav .site-lang-dropdown__option[aria-checked="true"] {
+  color: #2d3748 !important;
 }
 
 @media (max-width: 600px) {

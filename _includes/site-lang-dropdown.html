@@ -1,15 +1,38 @@
 <div class="site-lang-dropdown">
-  <button type="button" class="site-lang-dropdown__trigger" aria-expanded="false" aria-haspopup="menu" aria-controls="site-lang-menu">
-    <span class="i18n-en">Language</span>
-    <span class="i18n-zh">语言</span>
-    <span class="site-lang-dropdown__caret" aria-hidden="true"></span>
+  <button
+    type="button"
+    class="site-lang-dropdown__trigger"
+    aria-expanded="false"
+    aria-haspopup="menu"
+    aria-controls="site-lang-menu"
+    aria-label="Language / 语言"
+  >
+    <svg class="site-lang-dropdown__globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
+      <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <ellipse cx="12" cy="12" rx="3.6" ry="9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M3.5 12h17M5.2 7.5h13.6M5.2 16.5h13.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+    </svg>
+    <span class="site-lang-dropdown__current" data-site-lang-current>EN</span>
+    <svg class="site-lang-dropdown__chevron" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" focusable="false">
+      <path d="M2.2 4.2L6 8l3.8-3.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
   </button>
   <div id="site-lang-menu" class="site-lang-dropdown__panel" role="menu" hidden>
-    <button type="button" class="site-lang-dropdown__option" role="menuitemradio" data-site-lang="en" aria-checked="false">
-      English
-    </button>
     <button type="button" class="site-lang-dropdown__option" role="menuitemradio" data-site-lang="zh" aria-checked="false">
-      中文
+      <svg class="site-lang-dropdown__globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
+        <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <ellipse cx="12" cy="12" rx="3.6" ry="9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M3.5 12h17M5.2 7.5h13.6M5.2 16.5h13.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <span class="site-lang-dropdown__label">中文</span>
+    </button>
+    <button type="button" class="site-lang-dropdown__option" role="menuitemradio" data-site-lang="en" aria-checked="false">
+      <svg class="site-lang-dropdown__globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
+        <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <ellipse cx="12" cy="12" rx="3.6" ry="9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M3.5 12h17M5.2 7.5h13.6M5.2 16.5h13.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <span class="site-lang-dropdown__label">English</span>
     </button>
   </div>
 </div>

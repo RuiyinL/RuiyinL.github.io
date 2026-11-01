@@ -9,6 +9,10 @@
       var key = opt.getAttribute("data-site-lang");
       opt.setAttribute("aria-checked", key === lang ? "true" : "false");
     });
+
+    document.querySelectorAll("[data-site-lang-current]").forEach(function (el) {
+      el.textContent = isZh ? "中" : "EN";
+    });
   }
 
   function findPubTarget(pubId) {
