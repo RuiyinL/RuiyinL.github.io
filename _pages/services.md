@@ -41,6 +41,7 @@ Academic Services
 
 
 - **Program Committee**
+  - The 24st International Conference on Mining Software Repositories (MSR), April 26-27, 2027, Dublin, Ireland.
   - The 21st International Conference on Mining Software Repositories (MSR), April 15-16, 2024, Lisbon, Portugal.
   - The CCF ChinaSoft 2025, Nov 28-30, 2025, Wuhan, China.
 
@@ -78,6 +79,7 @@ Academic Services
 
 
 - **程序委员会委员（PC）**
+  - The 24st International Conference on Mining Software Repositories (MSR), April 26-27, 2027, Dublin, Ireland.
   - The 21st International Conference on Mining Software Repositories (MSR), April 15-16, 2024, Lisbon, Portugal.
   - CCF ChinaSoft 2025, Nov 28-30, 2025, Wuhan, China.
 
