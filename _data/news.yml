@@ -1,6 +1,11 @@
 # 首页 News：按时间倒序；更新时在此文件顶部追加条目即可
 # pub_link 可选：对应 publications 页中的锚点 id，有则链到对应论文
 
+- date: "2026-12"
+  text_en: "Paper on rule taxonomy and evolution in AI IDEs accepted by ACM TOSEM."
+  text_zh: "AI IDE 规则分类与演化研究论文被 TOSEM 接收。"
+  pub_link: "rule-taxonomy-ai-ide-tosem-2026"
+
 - date: "2026-02"
   text_en: "Paper on ChatGPT in software development published in ACM TOSEM."
   text_zh: "ChatGPT与软件开发相关研究论文被 TOSEM 接收。"
